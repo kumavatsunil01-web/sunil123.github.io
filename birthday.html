@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kusuu Birthday ❤️</title>
+
+<style>
+body {
+  margin:0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:white;
+  text-align:center;
+}
+
+.container {
+  padding:30px;
+}
+
+h1 {
+  font-size:2.2rem;
+}
+
+.heart {
+  font-size:35px;
+  animation:beat 1s infinite;
+}
+
+@keyframes beat {
+  0%,100%{transform:scale(1);}
+  50%{transform:scale(1.2);}
+}
+
+.btn {
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:#ff4b6e;
+  color:white;
+  font-size:16px;
+}
+
+.gallery img {
+  width:130px;
+  margin:8px;
+  border-radius:12px;
+}
+
+.hidden {
+  display:none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- SONG -->
+<audio id="music" loop>
+  <source src="https://audio.com/pinak-warankar/audio/02-darkhaast-shivaay-arijit-singh-190kbps" type="audio/mpeg">
+</audio>
+
+<div class="container">
+  <h1>🎉 Happy Birthday Kusuu 🖤 🎂</h1>
+  <div class="heart">❤️</div>
+
+  <p>Tu meri life ka sabse beautiful part hai 💖</p>
+
+  <button class="btn" onclick="playMusic();showSurprise()">Click for Surprise 🎁</button>
+
+  <div id="surprise" class="hidden">
+    <h2>💌 My Queen Kusuu 🖤</h2>
+    <p>Raahon me mere saath chal... 💕</p>
+
+    <div class="gallery">
+      <img src="pic1.jpg">
+      <img src="pic2.jpg">
+      <img src="pic3.jpg">
+      <img src="pic4.jpg">
+    </div>
+  </div>
+</div>
+
+<script>
+function playMusic(){
+  document.getElementById("music").play();
+}
+
+function showSurprise(){
+  document.getElementById("surprise").style.display="block";
+}
+</script>
+
+</body>
+</html>
